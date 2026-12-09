@@ -1,8 +1,4 @@
 # CMSC-202-Project-2
-I’ll inspect the repository structure and key source files, then prepare a concise README-oriented overview.I need to inspect the implementation and build instructions to write an accurate README.# CMSC-202-Project-2
-
-A console-based C++ implementation of Doodle God for UMBC CMSC 202. Players combine discovered elements to create new elements using recipes loaded from a text file.
-
 ## Features
 
 - Names the player's Doodle God
